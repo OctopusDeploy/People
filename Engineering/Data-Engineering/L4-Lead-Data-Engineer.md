@@ -12,6 +12,8 @@
 - I am a well-rounded data engineer and have strong analytical skills to solve and communicate problems.
 - I am an expert in my team's domain I have a strong understanding of data-platform capabilities from ingestion through to visualisation.
 - I am comfortable diving head-first into moderately risky situations with relatively little upfront information and oversight.
+- I drive or participate in driving target architecture for the system(s) my team owns.
+- I identify and advocate for accrual or pay down of technical debt in my team's ownership space.
 - I stay up to date on evolving standards, platform features, and critical vendor and community-provided technologies.
 - I can deliver and guide delivery of small "proof of concept" outcomes for internal stakeholders and my peers.
 
@@ -21,6 +23,8 @@
 - I performed analysis and communicated findings that drove strategic outcomes for the organisation.
 - I successfully completed a large complex project with multiple components.
 - I dived head-first into a new area of significant ambiguity or risk, led the investigation and worked towards resolved the issue.
+- I designed simple data platform abstractions (or capabilities) that enable others to work more efficiently with the data platform.
+- I worked with my team's EM to make a call on a technical debt tradeoff when pursuing a directional goal.
 
 </details>
 
