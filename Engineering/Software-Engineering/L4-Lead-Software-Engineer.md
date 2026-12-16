@@ -11,7 +11,7 @@
 
 - I am a well-rounded developer, architect and problem solver.
 - I am an expert in my team's domain.
-- I confidently tackle uncertain or risky situations with minimal upfront information and oversight.
+- I operate confidently where there is ambiguity or risk: I gather and analyse what I can, then back my judgement to fill the gaps.
 - I make thoughtful architectural decisions, addressing cross-cutting concerns like infrastructure, security, scalability, and maintainability.
 - I drive or participate in driving target architecture for the system(s) my team owns.
 - I identify and advocate for accrual or pay down of technical debt in my team's ownership space.
