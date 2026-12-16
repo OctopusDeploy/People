@@ -13,7 +13,7 @@
 - I am an expert in my team's domain I have a strong understanding of data-platform capabilities from ingestion through to visualisation.
 - I am comfortable diving head-first into moderately risky situations with relatively little upfront information and oversight.
 - I drive or participate in driving target architecture for the system(s) my team owns.
-- I identify and advocate for accrual or pay down of technical debt in my team's ownership space.
+- I identify and advocate for accrual or payment of technical debt in my team's ownership space.
 - I stay up to date on evolving standards, platform features, and critical vendor and community-provided technologies.
 - I can deliver and guide delivery of small "proof of concept" outcomes for internal stakeholders and my peers.
 
